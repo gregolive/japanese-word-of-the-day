@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-02",
+  "word": {
+    "text": "安全",
+    "reading": "あんぜん",
+    "pos": ["Noun", "Na-adjective"],
+    "jlpt": "N4",
+    "jmdict_id": 1153930
+  },
+  "definition_en": "safety; security",
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["この", ""],
+          ["道", "みち"],
+          ["は", ""],
+          ["安全", "あんぜん"],
+          ["です。", ""]
+        ],
+        "en": "This road is safe."
+      },
+      {
+        "segments": [
+          ["電車", "でんしゃ"],
+          ["は", ""],
+          ["安全", "あんぜん"],
+          ["な", ""],
+          ["乗", "の"],
+          ["り", ""],
+          ["物", "もの"],
+          ["です。", ""]
+        ],
+        "en": "The train is a safe means of transportation."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["夜道", "よみち"],
+          ["でも", ""],
+          ["安全", "あんぜん"],
+          ["に", ""],
+          ["歩", "ある"],
+          ["けるよう、", ""],
+          ["街灯", "がいとう"],
+          ["が", ""],
+          ["増", "ふ"],
+          ["やされた。", ""]
+        ],
+        "en": "More streetlights were installed so that people could walk safely even on dark streets."
+      },
+      {
+        "segments": [
+          ["工場", "こうじょう"],
+          ["では", ""],
+          ["作業", "さぎょう"],
+          ["員", "いん"],
+          ["の", ""],
+          ["安全", "あんぜん"],
+          ["を", ""],
+          ["最", "さい"],
+          ["優先", "ゆうせん"],
+          ["に", ""],
+          ["考", "かんが"],
+          ["えている。", ""]
+        ],
+        "en": "At the factory, the safety of the workers is considered the top priority."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["施設", "しせつ"],
+          ["の", ""],
+          ["安全", "あんぜん"],
+          ["を", ""],
+          ["保", "たも"],
+          ["つため、", ""],
+          ["定期", "ていき"],
+          ["的", "てき"],
+          ["な", ""],
+          ["点検", "てんけん"],
+          ["が", ""],
+          ["欠", "か"],
+          ["かせない。", ""]
+        ],
+        "en": "Regular inspections are indispensable to maintain the safety of the facility."
+      },
+      {
+        "segments": [
+          ["会議", "かいぎ"],
+          ["では、", ""],
+          ["参加", "さんか"],
+          ["者", "しゃ"],
+          ["の", ""],
+          ["安全", "あんぜん"],
+          ["と", ""],
+          ["快適", "かいてき"],
+          ["さの", ""],
+          ["両立", "りょうりつ"],
+          ["が", ""],
+          ["課題", "かだい"],
+          ["として", ""],
+          ["論", "ろん"],
+          ["じられた。", ""]
+        ],
+        "en": "At the meeting, balancing the safety and comfort of participants was discussed as an issue."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["危", "あぶ"],
+      ["ないことがなく、", ""],
+      ["安心", "あんしん"],
+      ["していられる", ""],
+      ["状態", "じょうたい"],
+      ["です。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
