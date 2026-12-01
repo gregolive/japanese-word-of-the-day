@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-03",
+  "word": {
+    "text": "ママ",
+    "reading": "ママ",
+    "pos": [
+      "Noun"
+    ],
+    "jlpt": "N3",
+    "jmdict_id": 1129240
+  },
+  "definition_en": "mom; mommy; mum; mummy",
+  "glosses": [
+    "female proprietress (of a bar, etc.)"
+  ],
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["ママは", ""],
+          ["料理", "りょうり"],
+          ["が", ""],
+          ["上手", "じょうず"],
+          ["です。", ""]
+        ],
+        "en": "Mom is good at cooking."
+      },
+      {
+        "segments": [
+          ["ママ、お", ""],
+          ["腹", "なか"],
+          ["が", ""],
+          ["空", "あ"],
+          ["きました。", ""]
+        ],
+        "en": "Mommy, I'm hungry."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["昨日", "きのう"],
+          ["、ママに", ""],
+          ["電話", "でんわ"],
+          ["をかけて、", ""],
+          ["元気", "げんき"],
+          ["かどうか", ""],
+          ["聞", "き"],
+          ["きました。", ""]
+        ],
+        "en": "Yesterday I called Mom and asked whether she was doing well."
+      },
+      {
+        "segments": [
+          ["週末", "しゅうまつ"],
+          ["はママと", ""],
+          ["一緒", "いっしょ"],
+          ["に", ""],
+          ["買", "か"],
+          ["い", ""],
+          ["物", "もの"],
+          ["に", ""],
+          ["行", "い"],
+          ["く", ""],
+          ["予定", "よてい"],
+          ["です。", ""]
+        ],
+        "en": "I plan to go shopping with Mom this weekend."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["離", "はな"],
+          ["れて", ""],
+          ["暮", "く"],
+          ["らすママの", ""],
+          ["手料理", "てりょうり"],
+          ["が", ""],
+          ["恋", "こい"],
+          ["しくなり、", ""],
+          ["久", "ひさ"],
+          ["しぶりに", ""],
+          ["実家", "じっか"],
+          ["へ", ""],
+          ["帰", "かえ"],
+          ["ることにした。", ""]
+        ],
+        "en": "Missing the home-cooked meals of my mother, who lives far away, I decided to return to my parents' house after a long time."
+      },
+      {
+        "segments": [
+          ["幼", "おさな"],
+          ["い", ""],
+          ["弟", "おとうと"],
+          ["を", ""],
+          ["寝", "ね"],
+          ["かしつけるママの", ""],
+          ["穏", "おだ"],
+          ["やかな", ""],
+          ["声", "こえ"],
+          ["が、", ""],
+          ["今", "いま"],
+          ["も", ""],
+          ["耳", "みみ"],
+          ["に", ""],
+          ["残", "のこ"],
+          ["っている。", ""]
+        ],
+        "en": "The gentle voice of Mom putting my little brother to sleep still lingers in my ears."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["子", "こ"],
+      ["どもが、", ""],
+      ["自分", "じぶん"],
+      ["の", ""],
+      ["母", "はは"],
+      ["をよぶことばです。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
