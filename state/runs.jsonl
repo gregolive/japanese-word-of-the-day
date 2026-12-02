@@ -38,3 +38,4 @@
 {"at":"2026-11-29T04:09:04.288Z","date":"2026-12-01","word":"刈る","id":1209540,"outcome":"ai","attempts":1,"model":"claude-haiku-5-5","verify_model":"claude-haiku-5-5","input_tokens":2837,"output_tokens":1864}
 {"at":"2026-11-30T04:10:15.023Z","date":"2026-12-02","word":"安全","id":1153930,"outcome":"ai","attempts":1,"model":"claude-haiku-5-5","verify_model":"claude-haiku-5-5","input_tokens":2764,"output_tokens":1391}
 {"at":"2026-12-01T04:11:42.696Z","date":"2026-12-03","word":"ママ","id":1129240,"outcome":"ai","attempts":1,"model":"claude-haiku-5-5","verify_model":"claude-haiku-5-5","input_tokens":2876,"output_tokens":1648}
+{"at":"2026-12-02T04:11:56.353Z","date":"2026-12-04","word":"再会","id":1292390,"outcome":"ai","attempts":1,"model":"claude-haiku-5-5","verify_model":"claude-haiku-5-5","input_tokens":2827,"output_tokens":1693}

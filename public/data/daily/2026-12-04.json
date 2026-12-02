@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-04",
+  "word": {
+    "text": "再会",
+    "reading": "さいかい",
+    "pos": ["Noun", "Suru verb"],
+    "jlpt": "N1",
+    "jmdict_id": 1292390
+  },
+  "definition_en": "meeting again; reunion",
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["十", "じゅう"],
+          ["年", "ねん"],
+          ["ぶりに", ""],
+          ["友達", "ともだち"],
+          ["と", ""],
+          ["再会", "さいかい"],
+          ["しました。", ""]
+        ],
+        "en": "I met my friend again after ten years."
+      },
+      {
+        "segments": [
+          ["来年", "らいねん"],
+          ["、", ""],
+          ["先生", "せんせい"],
+          ["と", ""],
+          ["再会", "さいかい"],
+          ["する", ""],
+          ["予定", "よてい"],
+          ["です。", ""]
+        ],
+        "en": "I plan to see my teacher again next year."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["長", "なが"],
+          ["い", ""],
+          ["間", "ま"],
+          ["会", "あ"],
+          ["えなかった", ""],
+          ["幼", "おさな"],
+          ["なじみと、", ""],
+          ["駅前", "えきまえ"],
+          ["で", ""],
+          ["再会", "さいかい"],
+          ["した。", ""]
+        ],
+        "en": "I ran into a childhood friend I hadn't seen for a long time in front of the station."
+      },
+      {
+        "segments": [
+          ["留学", "りゅうがく"],
+          ["先", "さき"],
+          ["で", ""],
+          ["別", "わか"],
+          ["れた", ""],
+          ["友人", "ゆうじん"],
+          ["と、", ""],
+          ["五", "ご"],
+          ["年", "ねん"],
+          ["ぶりに", ""],
+          ["再会", "さいかい"],
+          ["できて", ""],
+          ["嬉", "うれ"],
+          ["しかった。", ""]
+        ],
+        "en": "I was happy to reunite after five years with a friend I had parted from while studying abroad."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["思", "おも"],
+          ["いがけない", ""],
+          ["場所", "ばしょ"],
+          ["での", ""],
+          ["再会", "さいかい"],
+          ["に、", ""],
+          ["互", "たが"],
+          ["いの", ""],
+          ["変", "か"],
+          ["わらぬ", ""],
+          ["笑顔", "えがお"],
+          ["を", ""],
+          ["確", "たし"],
+          ["かめ", ""],
+          ["合", "あ"],
+          ["った。", ""]
+        ],
+        "en": "At our unexpected reunion in an unlikely place, we confirmed each other's unchanged smiles."
+      },
+      {
+        "segments": [
+          ["歳月", "さいげつ"],
+          ["を", ""],
+          ["経", "へ"],
+          ["ての", ""],
+          ["再会", "さいかい"],
+          ["は、", ""],
+          ["互", "たが"],
+          ["いの", ""],
+          ["成長", "せいちょう"],
+          ["を", ""],
+          ["実感", "じっかん"],
+          ["させるひとときとなった。", ""]
+        ],
+        "en": "Our reunion after the passing of many years became a moment that made us feel how much we had each grown."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["前", "まえ"],
+      ["に", ""],
+      ["別", "わか"],
+      ["れた", ""],
+      ["人", "ひと"],
+      ["と、もう", ""],
+      ["一度", "いちど"],
+      ["会", "あ"],
+      ["うことです。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
