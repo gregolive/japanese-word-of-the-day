@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-05",
+  "word": {
+    "text": "つもり",
+    "reading": "つもり",
+    "pos": [
+      "Noun"
+    ],
+    "jlpt": "N4",
+    "jmdict_id": 1382980
+  },
+  "definition_en": "intention; plan; purpose; expectation",
+  "glosses": [
+    "belief",
+    "assumption",
+    "thought",
+    "conviction",
+    "estimate",
+    "estimation"
+  ],
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["明日", "あした"],
+          ["、", ""],
+          ["友達", "ともだち"],
+          ["と", ""],
+          ["映画", "えいが"],
+          ["を", ""],
+          ["見", "み"],
+          ["るつもりです。", ""]
+        ],
+        "en": "I plan to watch a movie with my friend tomorrow."
+      },
+      {
+        "segments": [
+          ["今年", "ことし"],
+          ["は", ""],
+          ["毎日", "まいにち"],
+          ["運動", "うんどう"],
+          ["するつもりです。", ""]
+        ],
+        "en": "This year, I intend to exercise every day."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["来週", "らいしゅう"],
+          ["は", ""],
+          ["実家", "じっか"],
+          ["に", ""],
+          ["帰", "かえ"],
+          ["るつもりだったが、", ""],
+          ["仕事", "しごと"],
+          ["で", ""],
+          ["行", "い"],
+          ["けなくなった。", ""]
+        ],
+        "en": "I had planned to go back to my parents' home next week, but I couldn't because of work."
+      },
+      {
+        "segments": [
+          ["彼", "かれ"],
+          ["は", ""],
+          ["二度", "にど"],
+          ["と", ""],
+          ["遅刻", "ちこく"],
+          ["しないつもりだと", ""],
+          ["言", "い"],
+          ["っていた。", ""]
+        ],
+        "en": "He said he would never be late again."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["彼女", "かのじょ"],
+          ["は", ""],
+          ["留学", "りゅうがく"],
+          ["で", ""],
+          ["得", "え"],
+          ["た", ""],
+          ["経験", "けいけん"],
+          ["を", ""],
+          ["生", "い"],
+          ["かして、", ""],
+          ["将来", "しょうらい"],
+          ["は", ""],
+          ["国際", "こくさい"],
+          ["的", "てき"],
+          ["な", ""],
+          ["分野", "ぶんや"],
+          ["で", ""],
+          ["働", "はたら"],
+          ["くつもりでいるようだ。", ""]
+        ],
+        "en": "It seems she intends to draw on the experience she gained studying abroad and work in the international field in the future."
+      },
+      {
+        "segments": [
+          ["そんなつもりで", ""],
+          ["言", "い"],
+          ["ったのではないので、どうか", ""],
+          ["誤解", "ごかい"],
+          ["しないでほしい。", ""]
+        ],
+        "en": "I didn't say it with that intention, so please don't misunderstand."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["これからしようと", ""],
+      ["考", "かんが"],
+      ["えていることです。", ""],
+      ["何", "なに"],
+      ["かをする", ""],
+      ["予定", "よてい"],
+      ["や", ""],
+      ["気持", "きも"],
+      ["ちのことです。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
