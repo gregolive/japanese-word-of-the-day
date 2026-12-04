@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-06",
+  "word": {
+    "text": "合間",
+    "reading": "あいま",
+    "pos": [
+      "Noun"
+    ],
+    "jlpt": "N1",
+    "jmdict_id": 1284670
+  },
+  "definition_en": "interval; break; pause; spare moment",
+  "glosses": ["gap (between objects)", "opening"],
+  "sentences": {},
+  "generated_by": {
+    "model": "jmdict-only",
+    "verified": true
+  }
+}
