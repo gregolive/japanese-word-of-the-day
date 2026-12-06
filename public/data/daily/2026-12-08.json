@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-08",
+  "word": {
+    "text": "思い付く",
+    "reading": "おもいつく",
+    "pos": [
+      "Godan verb"
+    ],
+    "jlpt": "N3",
+    "jmdict_id": 1589330
+  },
+  "definition_en": "to think of; to hit upon; to come into one's mind; to be struck with an idea",
+  "glosses": ["to remember", "to recall"],
+  "sentences": {},
+  "generated_by": {
+    "model": "jmdict-only",
+    "verified": true
+  }
+}
