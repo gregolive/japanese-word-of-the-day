@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-10",
+  "word": {
+    "text": "盗む",
+    "reading": "ぬすむ",
+    "pos": [
+      "Godan verb"
+    ],
+    "jlpt": "N4",
+    "jmdict_id": 1448440
+  },
+  "definition_en": "to steal",
+  "glosses": [
+    "to plagiarize",
+    "to steal (a technique, idea, etc.)",
+    "to watch and learn",
+    "to do stealthily"
+  ],
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["ドロボウが、お", ""],
+          ["金", "かね"],
+          ["を", ""],
+          ["盗", "ぬす"],
+          ["みました。", ""]
+        ],
+        "en": "A thief stole some money."
+      },
+      {
+        "segments": [
+          ["自転車", "じてんしゃ"],
+          ["を", ""],
+          ["盗", "ぬす"],
+          ["まれないように、かぎをかけます。", ""]
+        ],
+        "en": "I lock my bicycle so it won't be stolen."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["電車", "でんしゃ"],
+          ["の", ""],
+          ["中", "なか"],
+          ["で", ""],
+          ["財布", "さいふ"],
+          ["を", ""],
+          ["盗", "ぬす"],
+          ["まれたことに、", ""],
+          ["降", "お"],
+          ["りてから", ""],
+          ["気", "き"],
+          ["づいた。", ""]
+        ],
+        "en": "I didn't notice that my wallet had been stolen on the train until I got off."
+      },
+      {
+        "segments": [
+          ["家", "いえ"],
+          ["の", ""],
+          ["鍵", "かぎ"],
+          ["を", ""],
+          ["盗", "ぬす"],
+          ["まれないように、", ""],
+          ["窓", "まど"],
+          ["の", ""],
+          ["戸締", "とじ"],
+          ["まりを", ""],
+          ["確", "たし"],
+          ["かめておいた。", ""]
+        ],
+        "en": "To keep my house key from being stolen, I made sure the windows were locked."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["財布", "さいふ"],
+          ["を", ""],
+          ["盗", "ぬす"],
+          ["まれた", ""],
+          ["事実", "じじつ"],
+          ["に", ""],
+          ["気", "き"],
+          ["づいたのは、", ""],
+          ["人混", "ひとご"],
+          ["みを", ""],
+          ["離", "はな"],
+          ["れてからのことだった。", ""]
+        ],
+        "en": "It was not until I had left the crowd behind that I realized my wallet had been stolen."
+      },
+      {
+        "segments": [
+          ["旅行", "りょこう"],
+          ["先", "さき"],
+          ["で", ""],
+          ["貴重", "きちょう"],
+          ["品", "ひん"],
+          ["を", ""],
+          ["盗", "ぬす"],
+          ["まれぬよう、", ""],
+          ["彼", "かれ"],
+          ["はホテルの", ""],
+          ["金庫", "きんこ"],
+          ["を", ""],
+          ["利用", "りよう"],
+          ["することを", ""],
+          ["怠", "おこた"],
+          ["らなかった。", ""]
+        ],
+        "en": "To keep his valuables from being stolen while traveling, he never failed to use the hotel safe."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["人", "ひと"],
+      ["の", ""],
+      ["物", "もの"],
+      ["を、ゆるしをもらわずに", ""],
+      ["自分", "じぶん"],
+      ["の", ""],
+      ["物", "もの"],
+      ["にすることです。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
