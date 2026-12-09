@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-11",
+  "word": {
+    "text": "肌着",
+    "reading": "はだぎ",
+    "pos": [
+      "Noun"
+    ],
+    "jlpt": "N2",
+    "jmdict_id": 1476500
+  },
+  "definition_en": "underwear; underclothes; lingerie; chemise",
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["寒", "さむ"],
+          ["いので、", ""],
+          ["肌着", "はだぎ"],
+          ["を", ""],
+          ["着", "き"],
+          ["ます。", ""]
+        ],
+        "en": "It's cold, so I'm putting on an undershirt."
+      },
+      {
+        "segments": [
+          ["この", ""],
+          ["肌着", "はだぎ"],
+          ["は、", ""],
+          ["白", "しろ"],
+          ["くて", ""],
+          ["薄", "うす"],
+          ["いです。", ""]
+        ],
+        "en": "This undershirt is white and thin."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["寒", "さむ"],
+          ["さが", ""],
+          ["厳", "きび"],
+          ["しい", ""],
+          ["日", "ひ"],
+          ["は、", ""],
+          ["肌着", "はだぎ"],
+          ["の", ""],
+          ["上", "うえ"],
+          ["にセーターを", ""],
+          ["着", "き"],
+          ["るようにしている。", ""]
+        ],
+        "en": "On days when the cold is severe, I make a point of wearing a sweater over my undershirt."
+      },
+      {
+        "segments": [
+          ["洗濯", "せんたく"],
+          ["した", ""],
+          ["肌着", "はだぎ"],
+          ["を、ていねいに", ""],
+          ["畳", "たた"],
+          ["んでタンスにしまった。", ""]
+        ],
+        "en": "I carefully folded the freshly washed underwear and put it away in the chest of drawers."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["夏場", "なつば"],
+          ["は", ""],
+          ["汗", "あせ"],
+          ["をよく", ""],
+          ["吸", "す"],
+          ["う", ""],
+          ["肌着", "はだぎ"],
+          ["を", ""],
+          ["選", "えら"],
+          ["ぶことで、", ""],
+          ["一", "いち"],
+          ["日", "にち"],
+          ["の", ""],
+          ["不快", "ふかい"],
+          ["感", "かん"],
+          ["を", ""],
+          ["大", "おお"],
+          ["きく", ""],
+          ["減", "へ"],
+          ["らせる。", ""]
+        ],
+        "en": "In summer, choosing an undergarment that absorbs sweat well can greatly reduce discomfort over the course of the day."
+      },
+      {
+        "segments": [
+          ["乾燥", "かんそう"],
+          ["した", ""],
+          ["季節", "きせつ"],
+          ["には、", ""],
+          ["肌", "はだ"],
+          ["への", ""],
+          ["刺激", "しげき"],
+          ["が", ""],
+          ["少", "すく"],
+          ["ない", ""],
+          ["素材", "そざい"],
+          ["の", ""],
+          ["肌着", "はだぎ"],
+          ["を", ""],
+          ["身", "み"],
+          ["につけるのが", ""],
+          ["望", "のぞ"],
+          ["ましい。", ""]
+        ],
+        "en": "In dry seasons, it is advisable to wear underclothes made of a material that causes little irritation to the skin."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["体", "からだ"],
+      ["の", ""],
+      ["一番", "いちばん"],
+      ["近", "ちか"],
+      ["くで", ""],
+      ["着", "き"],
+      ["る、", ""],
+      ["薄", "うす"],
+      ["い", ""],
+      ["服", "ふく"],
+      ["です。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
