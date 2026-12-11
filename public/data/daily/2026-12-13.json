@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-13",
+  "word": {
+    "text": "ポット",
+    "reading": "ポット",
+    "pos": [
+      "Noun"
+    ],
+    "jlpt": "N1",
+    "jmdict_id": 1125290
+  },
+  "definition_en": "pot (esp. teapot, coffee pot)",
+  "glosses": ["vacuum bottle", "thermos flask"],
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["ポットにお", ""],
+          ["湯", "ゆ"],
+          ["があります。", ""]
+        ],
+        "en": "There is hot water in the pot."
+      },
+      {
+        "segments": [
+          ["朝", "あさ"],
+          ["、ポットでコーヒーを", ""],
+          ["入", "い"],
+          ["れました。", ""]
+        ],
+        "en": "In the morning, I made coffee in the pot."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["お", ""],
+          ["客", "きゃく"],
+          ["さんが", ""],
+          ["来", "き"],
+          ["たので、ポットにお", ""],
+          ["湯", "ゆ"],
+          ["を", ""],
+          ["足", "た"],
+          ["しておいた。", ""]
+        ],
+        "en": "Since a guest had come, I added more hot water to the pot."
+      },
+      {
+        "segments": [
+          ["ポットのお", ""],
+          ["茶", "ちゃ"],
+          ["が", ""],
+          ["冷", "さ"],
+          ["めてしまったので、", ""],
+          ["入", "い"],
+          ["れ", ""],
+          ["直", "なお"],
+          ["すことにした。", ""]
+        ],
+        "en": "The tea in the pot had gone cold, so I decided to brew it again."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["会議", "かいぎ"],
+          ["室", "しつ"],
+          ["では、ポットに", ""],
+          ["用意", "ようい"],
+          ["された", ""],
+          ["茶", "ちゃ"],
+          ["が", ""],
+          ["参加", "さんか"],
+          ["者", "しゃ"],
+          ["の", ""],
+          ["緊張", "きんちょう"],
+          ["をやわらげていた。", ""]
+        ],
+        "en": "In the meeting room, the tea prepared in the pot eased the participants' tension."
+      },
+      {
+        "segments": [
+          ["夜更", "よふ"],
+          ["けまで", ""],
+          ["語", "かた"],
+          ["り", ""],
+          ["合", "あ"],
+          ["ったあと、ポットに", ""],
+          ["残", "のこ"],
+          ["った", ""],
+          ["茶", "ちゃ"],
+          ["は、すっかり", ""],
+          ["冷", "さ"],
+          ["めきっていた。", ""]
+        ],
+        "en": "After talking together until late at night, the tea left in the pot had gone completely cold."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["お", ""],
+      ["茶", "ちゃ"],
+      ["やコーヒーを", ""],
+      ["入", "い"],
+      ["れておく、", ""],
+      ["大", "おお"],
+      ["きい", ""],
+      ["入", "い"],
+      ["れ", ""],
+      ["物", "もの"],
+      ["です。お", ""],
+      ["湯", "ゆ"],
+      ["もここに", ""],
+      ["入", "い"],
+      ["れます。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
