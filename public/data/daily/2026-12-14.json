@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-14",
+  "word": {
+    "text": "解釈",
+    "reading": "かいしゃく",
+    "pos": ["Noun", "Suru verb"],
+    "jlpt": "N3",
+    "jmdict_id": 1199010
+  },
+  "definition_en": "interpretation; explanation; reading; construction",
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["この", ""],
+          ["文章", "ぶんしょう"],
+          ["の", ""],
+          ["解釈", "かいしゃく"],
+          ["が、よくわかりません。", ""]
+        ],
+        "en": "I don't really understand the interpretation of this passage."
+      },
+      {
+        "segments": [
+          ["先生", "せんせい"],
+          ["の", ""],
+          ["話", "はなし"],
+          ["の", ""],
+          ["解釈", "かいしゃく"],
+          ["を、みんなで", ""],
+          ["考", "かんが"],
+          ["えました。", ""]
+        ],
+        "en": "We all thought together about the interpretation of the teacher's story."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["同", "おな"],
+          ["じ", ""],
+          ["詩", "し"],
+          ["でも、", ""],
+          ["読", "よ"],
+          ["む", ""],
+          ["人", "ひと"],
+          ["によって", ""],
+          ["解釈", "かいしゃく"],
+          ["が", ""],
+          ["変", "か"],
+          ["わるのがおもしろい。", ""]
+        ],
+        "en": "It's interesting that even the same poem can be interpreted differently depending on the reader."
+      },
+      {
+        "segments": [
+          ["友達", "ともだち"],
+          ["の", ""],
+          ["言葉", "ことば"],
+          ["を", ""],
+          ["前向", "まえむ"],
+          ["きに", ""],
+          ["解釈", "かいしゃく"],
+          ["したら、", ""],
+          ["気持", "きも"],
+          ["ちが", ""],
+          ["少", "すこ"],
+          ["し", ""],
+          ["楽", "らく"],
+          ["になった。", ""]
+        ],
+        "en": "When I took my friend's words in a positive way, I felt a little relieved."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["作者", "さくしゃ"],
+          ["の", ""],
+          ["意図", "いと"],
+          ["を", ""],
+          ["正", "ただ"],
+          ["しく", ""],
+          ["解釈", "かいしゃく"],
+          ["するには、", ""],
+          ["時代", "じだい"],
+          ["背景", "はいけい"],
+          ["への", ""],
+          ["深", "ふか"],
+          ["い", ""],
+          ["理解", "りかい"],
+          ["が", ""],
+          ["欠", "か"],
+          ["かせない。", ""]
+        ],
+        "en": "To interpret the author's intent correctly, a deep understanding of the historical background is indispensable."
+      },
+      {
+        "segments": [
+          ["相手", "あいて"],
+          ["の", ""],
+          ["沈黙", "ちんもく"],
+          ["を", ""],
+          ["好意", "こうい"],
+          ["的", "てき"],
+          ["に", ""],
+          ["解釈", "かいしゃく"],
+          ["するか", ""],
+          ["否定", "ひてい"],
+          ["的", "てき"],
+          ["に", ""],
+          ["捉", "とら"],
+          ["えるかで、", ""],
+          ["関係", "かんけい"],
+          ["の", ""],
+          ["印象", "いんしょう"],
+          ["は", ""],
+          ["大", "おお"],
+          ["きく", ""],
+          ["変", "か"],
+          ["わるものだ。", ""]
+        ],
+        "en": "Whether one reads the other person's silence favorably or negatively can greatly change the impression of the relationship."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["ことばや", ""],
+      ["文章", "ぶんしょう"],
+      ["、ものごとの", ""],
+      ["意味", "いみ"],
+      ["を、", ""],
+      ["自分", "じぶん"],
+      ["なりに", ""],
+      ["考", "かんが"],
+      ["えて", ""],
+      ["説明", "せつめい"],
+      ["することです。わかりやすく", ""],
+      ["言", "い"],
+      ["い", ""],
+      ["直", "なお"],
+      ["すことも", ""],
+      ["含", "ふく"],
+      ["みます。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
