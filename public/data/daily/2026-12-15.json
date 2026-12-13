@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-15",
+  "word": {
+    "text": "ふざける",
+    "reading": "ふざける",
+    "pos": [
+      "Ichidan verb"
+    ],
+    "jlpt": "N2",
+    "jmdict_id": 1566450
+  },
+  "definition_en": "to joke; to jest; to kid; to josh",
+  "glosses": [
+    "to make fun of",
+    "to laugh at",
+    "to play a prank",
+    "to romp",
+    "to gambol",
+    "to frolic"
+  ],
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["弟", "おとうと"],
+          ["はいつもふざけて、わたしを", ""],
+          ["笑", "わら"],
+          ["わせます。", ""]
+        ],
+        "en": "My younger brother always jokes around and makes me laugh."
+      },
+      {
+        "segments": [
+          ["授業", "じゅぎょう"],
+          ["中", "ちゅう"],
+          ["にふざけてはいけません。", ""]
+        ],
+        "en": "You shouldn't joke around during class."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["彼", "かれ"],
+          ["はふざけているように", ""],
+          ["見", "み"],
+          ["えるが、", ""],
+          ["実", "じつ"],
+          ["はとても", ""],
+          ["真面目", "まじめ"],
+          ["な", ""],
+          ["人", "ひと"],
+          ["だ。", ""]
+        ],
+        "en": "He seems to be joking around, but he is actually a very serious person."
+      },
+      {
+        "segments": [
+          ["会議", "かいぎ"],
+          ["中", "ちゅう"],
+          ["にふざけたことを", ""],
+          ["言", "い"],
+          ["って、みんなを", ""],
+          ["困", "こま"],
+          ["らせてしまった。", ""]
+        ],
+        "en": "During the meeting I said something jokey and ended up putting everyone in an awkward spot."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["彼", "かれ"],
+          ["は", ""],
+          ["一見", "いっけん"],
+          ["ふざけた", ""],
+          ["態度", "たいど"],
+          ["を", ""],
+          ["取", "と"],
+          ["りながらも、その", ""],
+          ["言葉", "ことば"],
+          ["の", ""],
+          ["裏", "うら"],
+          ["には", ""],
+          ["深", "ふか"],
+          ["い", ""],
+          ["本音", "ほんね"],
+          ["が", ""],
+          ["隠", "かく"],
+          ["されていた。", ""]
+        ],
+        "en": "Though he seemed to be joking around at first glance, a deep, sincere truth lay hidden behind his words."
+      },
+      {
+        "segments": [
+          ["場", "ば"],
+          ["を", ""],
+          ["和", "なご"],
+          ["ませようとしてふざけてみせたのだろうが、かえって", ""],
+          ["聞", "き"],
+          ["き", ""],
+          ["手", "て"],
+          ["の", ""],
+          ["反感", "はんかん"],
+          ["を", ""],
+          ["買", "か"],
+          ["う", ""],
+          ["結果", "けっか"],
+          ["となった。", ""]
+        ],
+        "en": "He had probably tried to lighten the mood by joking around, but it instead ended up provoking the ire of his listeners."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["冗談", "じょうだん"],
+      ["を", ""],
+      ["言", "い"],
+      ["って、", ""],
+      ["人", "ひと"],
+      ["を", ""],
+      ["笑", "わら"],
+      ["わせようとします。あまり", ""],
+      ["真面目", "まじめ"],
+      ["ではない", ""],
+      ["行動", "こうどう"],
+      ["をすることです。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
