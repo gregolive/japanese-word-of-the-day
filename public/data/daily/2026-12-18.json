@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-18",
+  "word": {
+    "text": "働き",
+    "reading": "はたらき",
+    "pos": [
+      "Noun"
+    ],
+    "jlpt": "N3",
+    "jmdict_id": 1451040
+  },
+  "definition_en": "work; labor; labour",
+  "glosses": [
+    "achievement",
+    "performance",
+    "ability",
+    "talent",
+    "salary",
+    "income"
+  ],
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["母", "はは"],
+          ["の", ""],
+          ["働", "はたら"],
+          ["きは、とても", ""],
+          ["大切", "たいせつ"],
+          ["です。", ""]
+        ],
+        "en": "My mother's work is very important."
+      },
+      {
+        "segments": [
+          ["みんなの", ""],
+          ["働", "はたら"],
+          ["きで、", ""],
+          ["部屋", "へや"],
+          ["がきれいになりました。", ""]
+        ],
+        "en": "Thanks to everyone's efforts, the room became clean."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["彼女", "かのじょ"],
+          ["の", ""],
+          ["働", "はたら"],
+          ["きのおかげで、プロジェクトは", ""],
+          ["無事", "ぶじ"],
+          ["に", ""],
+          ["終", "お"],
+          ["わった。", ""]
+        ],
+        "en": "Thanks to her work, the project was completed without trouble."
+      },
+      {
+        "segments": [
+          ["社員", "しゃいん"],
+          ["一人", "ひとり"],
+          ["ひとりの", ""],
+          ["働", "はたら"],
+          ["きが、", ""],
+          ["会社", "かいしゃ"],
+          ["の", ""],
+          ["成長", "せいちょう"],
+          ["を", ""],
+          ["支", "ささ"],
+          ["えている。", ""]
+        ],
+        "en": "Each employee's work supports the company's growth."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["長年", "ながねん"],
+          ["にわたる", ""],
+          ["職員", "しょくいん"],
+          ["たちの", ""],
+          ["地道", "じみち"],
+          ["な", ""],
+          ["働", "はたら"],
+          ["きが、この", ""],
+          ["施設", "しせつ"],
+          ["の", ""],
+          ["信頼", "しんらい"],
+          ["を", ""],
+          ["築", "きず"],
+          ["いてきたのである。", ""]
+        ],
+        "en": "The steady, long-standing work of the staff has built the trust that this facility enjoys."
+      },
+      {
+        "segments": [
+          ["彼", "かれ"],
+          ["の", ""],
+          ["献身", "けんしん"],
+          ["的", "てき"],
+          ["な", ""],
+          ["働", "はたら"],
+          ["きがなければ、この", ""],
+          ["計画", "けいかく"],
+          ["は", ""],
+          ["到底", "とうてい"],
+          ["実現", "じつげん"],
+          ["しなかったであろう。", ""]
+        ],
+        "en": "Without his dedicated work, this plan would never have come to fruition."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["人", "ひと"],
+      ["が", ""],
+      ["仕事", "しごと"],
+      ["で", ""],
+      ["力", "ちから"],
+      ["を", ""],
+      ["出", "だ"],
+      ["して、みんなの", ""],
+      ["役", "やく"],
+      ["に", ""],
+      ["立", "た"],
+      ["つことです。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
