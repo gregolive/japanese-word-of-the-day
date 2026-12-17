@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-19",
+  "word": {
+    "text": "アンケート",
+    "reading": "アンケート",
+    "pos": [
+      "Noun"
+    ],
+    "jlpt": "N3",
+    "jmdict_id": 1019940
+  },
+  "definition_en": "questionnaire; survey; poll",
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["昨日", "きのう"],
+          ["、", ""],
+          ["友達", "ともだち"],
+          ["とアンケートに", ""],
+          ["答", "こた"],
+          ["えました。", ""]
+        ],
+        "en": "Yesterday, I answered a survey with my friend."
+      },
+      {
+        "segments": [
+          ["駅", "えき"],
+          ["で、アンケートをお", ""],
+          ["願", "ねが"],
+          ["いされました。", ""]
+        ],
+        "en": "At the station, I was asked to fill out a questionnaire."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["新", "あたら"],
+          ["しいカフェについて、お", ""],
+          ["客", "きゃく"],
+          ["さんにアンケートを", ""],
+          ["取", "と"],
+          ["りました。", ""]
+        ],
+        "en": "We ran a survey of customers about the new café."
+      },
+      {
+        "segments": [
+          ["授業", "じゅぎょう"],
+          ["の", ""],
+          ["後", "のち"],
+          ["にアンケートを", ""],
+          ["書", "か"],
+          ["いてほしいと", ""],
+          ["先生", "せんせい"],
+          ["に", ""],
+          ["言", "い"],
+          ["われた。", ""]
+        ],
+        "en": "After class, the teacher asked us to fill out a questionnaire."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["アンケートの", ""],
+          ["結果", "けっか"],
+          ["を", ""],
+          ["分析", "ぶんせき"],
+          ["したところ、", ""],
+          ["若者", "わかもの"],
+          ["の", ""],
+          ["多", "おお"],
+          ["くが", ""],
+          ["休日", "きゅうじつ"],
+          ["の", ""],
+          ["過", "す"],
+          ["ごし", ""],
+          ["方", "かた"],
+          ["に", ""],
+          ["変化", "へんか"],
+          ["を", ""],
+          ["感", "かん"],
+          ["じていることが", ""],
+          ["分", "わ"],
+          ["かった。", ""]
+        ],
+        "en": "When we analyzed the survey results, we found that many young people felt their way of spending holidays had changed."
+      },
+      {
+        "segments": [
+          ["回答", "かいとう"],
+          ["者", "しゃ"],
+          ["の", ""],
+          ["偏", "かたよ"],
+          ["りを", ""],
+          ["考慮", "こうりょ"],
+          ["せずにアンケートの", ""],
+          ["数値", "すうち"],
+          ["を", ""],
+          ["鵜呑", "うの"],
+          ["みにすると、", ""],
+          ["誤", "あやま"],
+          ["った", ""],
+          ["結論", "けつろん"],
+          ["を", ""],
+          ["導", "みちび"],
+          ["きかねない。", ""]
+        ],
+        "en": "If you accept survey figures at face value without considering respondent bias, you may well reach a mistaken conclusion."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["たくさんの", ""],
+      ["人", "ひと"],
+      ["に", ""],
+      ["質問", "しつもん"],
+      ["をして、", ""],
+      ["考", "かんが"],
+      ["えを", ""],
+      ["聞", "き"],
+      ["くことです。また、その", ""],
+      ["質問", "しつもん"],
+      ["の", ""],
+      ["紙", "かみ"],
+      ["のことも", ""],
+      ["言", "い"],
+      ["います。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
