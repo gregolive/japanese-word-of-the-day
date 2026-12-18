@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-20",
+  "word": {
+    "text": "身近",
+    "reading": "みぢか",
+    "pos": ["Na-adjective", "Noun"],
+    "jlpt": "N1",
+    "jmdict_id": 1365650
+  },
+  "definition_en": "near oneself; close to one; familiar",
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["身近", "みぢか"],
+          ["な", ""],
+          ["店", "みせ"],
+          ["で", ""],
+          ["野菜", "やさい"],
+          ["を", ""],
+          ["買", "か"],
+          ["います。", ""]
+        ],
+        "en": "I buy vegetables at a shop near me."
+      },
+      {
+        "segments": [
+          ["身近", "みぢか"],
+          ["な", ""],
+          ["人", "ひと"],
+          ["と", ""],
+          ["話", "はな"],
+          ["すのは", ""],
+          ["楽", "たの"],
+          ["しいです。", ""]
+        ],
+        "en": "Talking with people close to me is fun."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["身近", "みぢか"],
+          ["な", ""],
+          ["出来事", "できごと"],
+          ["を", ""],
+          ["題材", "だいざい"],
+          ["にした", ""],
+          ["小説", "しょうせつ"],
+          ["を", ""],
+          ["読", "よ"],
+          ["んだ。", ""]
+        ],
+        "en": "I read a novel based on everyday events close to people's lives."
+      },
+      {
+        "segments": [
+          ["身近", "みぢか"],
+          ["な", ""],
+          ["問題", "もんだい"],
+          ["から", ""],
+          ["考", "かんが"],
+          ["えると、", ""],
+          ["理解", "りかい"],
+          ["しやすい。", ""]
+        ],
+        "en": "Thinking from familiar problems makes things easier to understand."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["科学", "かがく"],
+          ["の", ""],
+          ["知識", "ちしき"],
+          ["は、", ""],
+          ["身近", "みぢか"],
+          ["な", ""],
+          ["現象", "げんしょう"],
+          ["の", ""],
+          ["観察", "かんさつ"],
+          ["から", ""],
+          ["生", "う"],
+          ["まれることが", ""],
+          ["多", "おお"],
+          ["い。", ""]
+        ],
+        "en": "Scientific knowledge often arises from observing phenomena close to everyday life."
+      },
+      {
+        "segments": [
+          ["身近", "みぢか"],
+          ["な", ""],
+          ["人間", "にんげん"],
+          ["関係", "かんけい"],
+          ["においてこそ、", ""],
+          ["相手", "あいて"],
+          ["への", ""],
+          ["思", "おも"],
+          ["いやりが", ""],
+          ["試", "ため"],
+          ["されるものだ。", ""]
+        ],
+        "en": "It is precisely in close personal relationships that consideration for others is put to the test."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["自分", "じぶん"],
+      ["のそばにあって、よく", ""],
+      ["知", "し"],
+      ["っていることです。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
