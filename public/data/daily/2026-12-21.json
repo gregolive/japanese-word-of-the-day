@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-21",
+  "word": {
+    "text": "久しぶり",
+    "reading": "ひさしぶり",
+    "pos": [
+      "No-adjective",
+      "Na-adjective",
+      "Noun"
+    ],
+    "jlpt": "N4",
+    "jmdict_id": 1227370
+  },
+  "definition_en": "a long time (since the last time); first in a long time",
+  "glosses": ["it's been a long time", "long time no see"],
+  "sentences": {},
+  "generated_by": {
+    "model": "jmdict-only",
+    "verified": true
+  }
+}
