@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-22",
+  "word": {
+    "text": "からかう",
+    "reading": "からかう",
+    "pos": [
+      "Godan verb"
+    ],
+    "jlpt": "N2",
+    "jmdict_id": 1567650
+  },
+  "definition_en": "to tease; to make fun of; to poke fun at; to make a crack about",
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["弟", "おとうと"],
+          ["が", ""],
+          ["私", "わたし"],
+          ["をからかいました。", ""]
+        ],
+        "en": "My younger brother teased me."
+      },
+      {
+        "segments": [
+          ["友達", "ともだち"],
+          ["に", ""],
+          ["名前", "なまえ"],
+          ["をからかわれました。", ""]
+        ],
+        "en": "My friend teased me about my name."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["彼", "かれ"],
+          ["は", ""],
+          ["緊張", "きんちょう"],
+          ["している", ""],
+          ["私", "わたし"],
+          ["を", ""],
+          ["見", "み"],
+          ["て、からかい", ""],
+          ["続", "つづ"],
+          ["けた。", ""]
+        ],
+        "en": "Seeing me nervous, he kept teasing me."
+      },
+      {
+        "segments": [
+          ["悪気", "わるぎ"],
+          ["はないのだろうが、からかわれるのは", ""],
+          ["気分", "きぶん"],
+          ["がよくない。", ""]
+        ],
+        "en": "He probably didn't mean any harm, but being teased isn't pleasant."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["あの", ""],
+          ["男", "おとこ"],
+          ["は", ""],
+          ["相手", "あいて"],
+          ["の", ""],
+          ["反応", "はんのう"],
+          ["を", ""],
+          ["面白", "おもしろ"],
+          ["がって、わざとからかうような", ""],
+          ["口", "くち"],
+          ["ぶりで", ""],
+          ["話", "はな"],
+          ["し", ""],
+          ["続", "つづ"],
+          ["けた。", ""]
+        ],
+        "en": "That man enjoyed watching the other person's reaction and kept talking in a deliberately mocking tone."
+      },
+      {
+        "segments": [
+          ["冗談", "じょうだん"],
+          ["のつもりでからかったのに、", ""],
+          ["彼女", "かのじょ"],
+          ["が", ""],
+          ["本気", "ほんき"],
+          ["で", ""],
+          ["怒", "おこ"],
+          ["り", ""],
+          ["出", "だ"],
+          ["したので、", ""],
+          ["私", "わたし"],
+          ["は", ""],
+          ["言葉", "ことば"],
+          ["に", ""],
+          ["詰", "つ"],
+          ["まった。", ""]
+        ],
+        "en": "I had meant it as a joke when I teased her, but she became genuinely angry, and I was left at a loss for words."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["人", "ひと"],
+      ["をわざと", ""],
+      ["笑", "わら"],
+      ["いものにして、いじわるを", ""],
+      ["言", "い"],
+      ["うことです。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
