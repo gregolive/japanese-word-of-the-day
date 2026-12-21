@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-23",
+  "word": {
+    "text": "刺さる",
+    "reading": "ささる",
+    "pos": [
+      "Godan verb"
+    ],
+    "jlpt": "N3",
+    "jmdict_id": 1306390
+  },
+  "definition_en": "to stick into (of something with a sharp point); to prick; to pierce; to get stuck (in)",
+  "glosses": ["to resonate emotionally", "to move"],
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["足", "あし"],
+          ["にとげが", ""],
+          ["刺", "さ"],
+          ["さりました。", ""]
+        ],
+        "en": "A thorn stuck into my foot."
+      },
+      {
+        "segments": [
+          ["針", "はり"],
+          ["が", ""],
+          ["指", "ゆび"],
+          ["に", ""],
+          ["刺", "さ"],
+          ["さって、", ""],
+          ["痛", "いた"],
+          ["いです。", ""]
+        ],
+        "en": "A needle stuck into my finger, and it hurts."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["手", "て"],
+          ["のひらにとげが", ""],
+          ["刺", "さ"],
+          ["さったまま、しばらく", ""],
+          ["気", "き"],
+          ["づかなかった。", ""]
+        ],
+        "en": "A thorn had been stuck in my palm, and I didn't notice it for a while."
+      },
+      {
+        "segments": [
+          ["公園", "こうえん"],
+          ["のベンチの", ""],
+          ["下", "した"],
+          ["に、", ""],
+          ["古", "ふる"],
+          ["い", ""],
+          ["釘", "くぎ"],
+          ["が", ""],
+          ["刺", "さ"],
+          ["さったままになっていた。", ""]
+        ],
+        "en": "An old nail was left sticking into the underside of the park bench."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["鋭", "するど"],
+          ["く", ""],
+          ["尖", "とが"],
+          ["った", ""],
+          ["枝", "えだ"],
+          ["先", "さき"],
+          ["が、", ""],
+          ["雪解", "ゆきど"],
+          ["けの", ""],
+          ["地面", "じめん"],
+          ["に", ""],
+          ["深", "ふか"],
+          ["く", ""],
+          ["刺", "さ"],
+          ["さっていた。", ""]
+        ],
+        "en": "The sharp tip of a branch was embedded deep in the thawing ground."
+      },
+      {
+        "segments": [
+          ["強風", "きょうふう"],
+          ["で", ""],
+          ["倒", "たお"],
+          ["れた", ""],
+          ["看板", "かんばん"],
+          ["の", ""],
+          ["支柱", "しちゅう"],
+          ["が、", ""],
+          ["芝生", "しばふ"],
+          ["の", ""],
+          ["地面", "じめん"],
+          ["に", ""],
+          ["斜", "なな"],
+          ["めに", ""],
+          ["刺", "さ"],
+          ["さっていた。", ""]
+        ],
+        "en": "The post of a sign knocked over by the strong wind was jutting diagonally into the lawn."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["とがった", ""],
+      ["物", "もの"],
+      ["が、ほかの", ""],
+      ["物", "もの"],
+      ["の", ""],
+      ["中", "なか"],
+      ["に", ""],
+      ["入", "はい"],
+      ["って、", ""],
+      ["動", "うご"],
+      ["かなくなることです。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
