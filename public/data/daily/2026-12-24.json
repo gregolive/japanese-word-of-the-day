@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-24",
+  "word": {
+    "text": "棚",
+    "reading": "たな",
+    "pos": [
+      "Noun"
+    ],
+    "jlpt": "N4",
+    "jmdict_id": 1416700
+  },
+  "definition_en": "shelf; ledge; rack",
+  "glosses": [
+    "trellis"
+  ],
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["本", "ほん"],
+          ["を", ""],
+          ["棚", "たな"],
+          ["に", ""],
+          ["置", "お"],
+          ["きました。", ""]
+        ],
+        "en": "I put the book on the shelf."
+      },
+      {
+        "segments": [
+          ["棚", "たな"],
+          ["の", ""],
+          ["上", "うえ"],
+          ["にコップがあります。", ""]
+        ],
+        "en": "There is a cup on the shelf."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["部屋", "へや"],
+          ["の", ""],
+          ["棚", "たな"],
+          ["には、", ""],
+          ["家族", "かぞく"],
+          ["の", ""],
+          ["写真", "しゃしん"],
+          ["がきれいに", ""],
+          ["並", "なら"],
+          ["べてある。", ""]
+        ],
+        "en": "Family photos are neatly arranged on the shelves in the room."
+      },
+      {
+        "segments": [
+          ["食器", "しょっき"],
+          ["棚", "たな"],
+          ["の", ""],
+          ["下", "した"],
+          ["の", ""],
+          ["段", "だん"],
+          ["に、", ""],
+          ["重", "おも"],
+          ["い", ""],
+          ["鍋", "なべ"],
+          ["をしまっておいた。", ""]
+        ],
+        "en": "I put the heavy pot away on the lower shelf of the cupboard."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["壁", "かべ"],
+          ["一", "いち"],
+          ["面", "めん"],
+          ["の", ""],
+          ["棚", "たな"],
+          ["には、", ""],
+          ["長年", "ながねん"],
+          ["集", "あつ"],
+          ["めてきた", ""],
+          ["蔵書", "ぞうしょ"],
+          ["が", ""],
+          ["隙間", "すきま"],
+          ["なく", ""],
+          ["収", "おさ"],
+          ["められていた。", ""]
+        ],
+        "en": "The shelves covering the entire wall held the collection of books gathered over many years, packed without a gap."
+      },
+      {
+        "segments": [
+          ["狭", "せま"],
+          ["い", ""],
+          ["台所", "だいどころ"],
+          ["では、", ""],
+          ["限", "かぎ"],
+          ["られた", ""],
+          ["棚", "たな"],
+          ["の", ""],
+          ["配置", "はいち"],
+          ["をどう", ""],
+          ["工夫", "くふう"],
+          ["するかが", ""],
+          ["収納", "しゅうのう"],
+          ["の", ""],
+          ["鍵", "かぎ"],
+          ["になる。", ""]
+        ],
+        "en": "In a small kitchen, the key to storage lies in how one devises the arrangement of the limited shelves."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["物", "もの"],
+      ["を", ""],
+      ["置", "お"],
+      ["くための", ""],
+      ["板", "いた"],
+      ["や、その", ""],
+      ["板", "いた"],
+      ["がついたものです。", ""],
+      ["壁", "かべ"],
+      ["に", ""],
+      ["付", "つ"],
+      ["けるものも、ひとりで", ""],
+      ["立", "た"],
+      ["つものもあります。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
