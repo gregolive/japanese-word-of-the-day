@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-25",
+  "word": {
+    "text": "満場",
+    "reading": "まんじょう",
+    "pos": ["Noun", "No-adjective"],
+    "jlpt": "N1",
+    "jmdict_id": 1526820
+  },
+  "definition_en": "whole house; whole audience",
+  "sentences": {},
+  "generated_by": {
+    "model": "jmdict-only",
+    "verified": true
+  }
+}
