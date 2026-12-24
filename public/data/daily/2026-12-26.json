@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-26",
+  "word": {
+    "text": "かかる",
+    "reading": "かかる",
+    "pos": [
+      "Godan verb"
+    ],
+    "jlpt": "N5",
+    "jmdict_id": 1207590
+  },
+  "definition_en": "to take (a resource, e.g. time or money)",
+  "glosses": [
+    "to hang",
+    "to come into view",
+    "to arrive"
+  ],
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["駅", "えき"],
+          ["まで", ""],
+          ["二", "に"],
+          ["十", "じゅう"],
+          ["分", "ふん"],
+          ["かかります。", ""]
+        ],
+        "en": "It takes twenty minutes to get to the station."
+      },
+      {
+        "segments": [
+          ["日本語", "にほんご"],
+          ["の", ""],
+          ["勉強", "べんきょう"],
+          ["にはお", ""],
+          ["金", "かね"],
+          ["がかかります。", ""]
+        ],
+        "en": "Studying Japanese costs money."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["準備", "じゅんび"],
+          ["には", ""],
+          ["思", "おも"],
+          ["った", ""],
+          ["以上", "いじょう"],
+          ["に", ""],
+          ["時間", "じかん"],
+          ["がかかった。", ""]
+        ],
+        "en": "The preparations took much more time than I had expected."
+      },
+      {
+        "segments": [
+          ["引", "ひ"],
+          ["っ", ""],
+          ["越", "こ"],
+          ["しには", ""],
+          ["意外", "いがい"],
+          ["と", ""],
+          ["費用", "ひよう"],
+          ["がかかるものだ。", ""]
+        ],
+        "en": "Moving house often costs more than you would think."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["この", ""],
+          ["計画", "けいかく"],
+          ["の", ""],
+          ["完成", "かんせい"],
+          ["までには、", ""],
+          ["相当", "そうとう"],
+          ["な", ""],
+          ["年月", "としつき"],
+          ["と", ""],
+          ["労力", "ろうりょく"],
+          ["がかかったに", ""],
+          ["違", "ちが"],
+          ["いない。", ""]
+        ],
+        "en": "Reaching completion of this project must have taken a considerable number of years and a great deal of effort."
+      },
+      {
+        "segments": [
+          ["一", "ひと"],
+          ["つの", ""],
+          ["論文", "ろんぶん"],
+          ["を", ""],
+          ["仕上", "しあ"],
+          ["げるには、", ""],
+          ["膨大", "ぼうだい"],
+          ["な", ""],
+          ["時間", "じかん"],
+          ["と", ""],
+          ["忍耐", "にんたい"],
+          ["がかかるものである。", ""]
+        ],
+        "en": "Completing a single academic paper requires an enormous amount of time and patience."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["何", "なに"],
+      ["かをするときに、", ""],
+      ["時間", "じかん"],
+      ["やお", ""],
+      ["金", "かね"],
+      ["が", ""],
+      ["必要", "ひつよう"],
+      ["になることです。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
