@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-27",
+  "word": {
+    "text": "文",
+    "reading": "ぶん",
+    "pos": [
+      "Noun"
+    ],
+    "jlpt": "N3",
+    "jmdict_id": 1505090
+  },
+  "definition_en": "sentence",
+  "glosses": [
+    "composition",
+    "text",
+    "writings",
+    "the literary arts (as opposed to the military arts)",
+    "academia",
+    "literature"
+  ],
+  "sentences": {},
+  "generated_by": {
+    "model": "jmdict-only",
+    "verified": true
+  }
+}
