@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-28",
+  "word": {
+    "text": "国連",
+    "reading": "こくれん",
+    "pos": [
+      "Noun"
+    ],
+    "jlpt": "N1",
+    "jmdict_id": 1287210
+  },
+  "definition_en": "United Nations; UN",
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["国連", "こくれん"],
+          ["の", ""],
+          ["本部", "ほんぶ"],
+          ["はニューヨークにあります。", ""]
+        ],
+        "en": "The headquarters of the United Nations is in New York."
+      },
+      {
+        "segments": [
+          ["私", "わたし"],
+          ["は", ""],
+          ["国連", "こくれん"],
+          ["のニュースを", ""],
+          ["読", "よ"],
+          ["みました。", ""]
+        ],
+        "en": "I read some news about the United Nations."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["友達", "ともだち"],
+          ["は", ""],
+          ["国連", "こくれん"],
+          ["で", ""],
+          ["働", "はたら"],
+          ["くために、", ""],
+          ["英語", "えいご"],
+          ["の", ""],
+          ["勉強", "べんきょう"],
+          ["を", ""],
+          ["続", "つづ"],
+          ["けているそうです。", ""]
+        ],
+        "en": "My friend is said to keep studying English in order to work at the United Nations."
+      },
+      {
+        "segments": [
+          ["国連", "こくれん"],
+          ["の", ""],
+          ["資料", "しりょう"],
+          ["を", ""],
+          ["読", "よ"],
+          ["んでいたら、", ""],
+          ["知", "し"],
+          ["らない", ""],
+          ["国", "くに"],
+          ["の", ""],
+          ["話", "はなし"],
+          ["がたくさん", ""],
+          ["書", "か"],
+          ["いてありました。", ""]
+        ],
+        "en": "While I was reading a United Nations document, I found many stories about countries I didn't know."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["国連", "こくれん"],
+          ["の", ""],
+          ["職員", "しょくいん"],
+          ["たちが", ""],
+          ["多言", "たげん"],
+          ["語", "ご"],
+          ["で", ""],
+          ["協力", "きょうりょく"],
+          ["して", ""],
+          ["資料", "しりょう"],
+          ["を", ""],
+          ["作成", "さくせい"],
+          ["する", ""],
+          ["様子", "ようす"],
+          ["は、", ""],
+          ["異", "い"],
+          ["文化", "ぶんか"],
+          ["理解", "りかい"],
+          ["の", ""],
+          ["難", "むずか"],
+          ["しさと", ""],
+          ["大切", "たいせつ"],
+          ["さを", ""],
+          ["物語", "ものがた"],
+          ["っていた。", ""]
+        ],
+        "en": "The way United Nations staff worked together across many languages to prepare documents revealed both the difficulty and the importance of understanding other cultures."
+      },
+      {
+        "segments": [
+          ["国連", "こくれん"],
+          ["が", ""],
+          ["発行", "はっこう"],
+          ["した", ""],
+          ["報告", "ほうこく"],
+          ["書", "しょ"],
+          ["を", ""],
+          ["精読", "せいどく"],
+          ["し、", ""],
+          ["各", "かく"],
+          ["地域", "ちいき"],
+          ["の", ""],
+          ["文化", "ぶんか"],
+          ["と", ""],
+          ["歴史", "れきし"],
+          ["の", ""],
+          ["違", "ちが"],
+          ["いについて", ""],
+          ["考察", "こうさつ"],
+          ["を", ""],
+          ["深", "ふか"],
+          ["めた。", ""]
+        ],
+        "en": "I read a report issued by the United Nations closely and deepened my reflection on the differences in culture and history among regions."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["世界", "せかい"],
+      ["の", ""],
+      ["多", "おお"],
+      ["くの", ""],
+      ["国", "くに"],
+      ["が", ""],
+      ["集", "あつ"],
+      ["まってつくった、", ""],
+      ["大", "おお"],
+      ["きな", ""],
+      ["国際", "こくさい"],
+      ["組織", "そしき"],
+      ["です。", ""],
+      ["平和", "へいわ"],
+      ["や", ""],
+      ["助", "たす"],
+      ["け", ""],
+      ["合", "あ"],
+      ["いのために", ""],
+      ["働", "はたら"],
+      ["いています。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
