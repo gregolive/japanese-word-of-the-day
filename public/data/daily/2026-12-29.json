@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-29",
+  "word": {
+    "text": "揃う",
+    "reading": "そろう",
+    "pos": [
+      "Godan verb"
+    ],
+    "jlpt": "N3",
+    "jmdict_id": 1406110
+  },
+  "definition_en": "to be complete; to be all present; to make a full set; to be satisfied (of conditions)",
+  "glosses": [
+    "to be equal",
+    "to be uniform",
+    "to be even",
+    "to match",
+    "to gather",
+    "to assemble"
+  ],
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["材料", "ざいりょう"],
+          ["が", ""],
+          ["全部", "ぜんぶ"],
+          ["揃", "そろ"],
+          ["いました。", ""]
+        ],
+        "en": "All the ingredients are here now."
+      },
+      {
+        "segments": [
+          ["みんな", ""],
+          ["揃", "そろ"],
+          ["いましたか？", ""]
+        ],
+        "en": "Is everyone here yet?"
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["会議", "かいぎ"],
+          ["に", ""],
+          ["必要", "ひつよう"],
+          ["な", ""],
+          ["資料", "しりょう"],
+          ["が", ""],
+          ["揃", "そろ"],
+          ["ったので、", ""],
+          ["始", "はじ"],
+          ["めることにしました。", ""]
+        ],
+        "en": "Since all the materials needed for the meeting were ready, we decided to begin."
+      },
+      {
+        "segments": [
+          ["旅行", "りょこう"],
+          ["の", ""],
+          ["準備", "じゅんび"],
+          ["はほぼ", ""],
+          ["揃", "そろ"],
+          ["ったが、パスポートがまだ", ""],
+          ["見", "み"],
+          ["つからない。", ""]
+        ],
+        "en": "Most of my travel preparations are complete, but I still can't find my passport."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["必要", "ひつよう"],
+          ["な", ""],
+          ["条件", "じょうけん"],
+          ["がすべて", ""],
+          ["揃", "そろ"],
+          ["って", ""],
+          ["初", "はじ"],
+          ["めて、この", ""],
+          ["計画", "けいかく"],
+          ["は", ""],
+          ["実行", "じっこう"],
+          ["に", ""],
+          ["移", "うつ"],
+          ["されることになる。", ""]
+        ],
+        "en": "Only once all the necessary conditions are met will this plan be put into action."
+      },
+      {
+        "segments": [
+          ["書類", "しょるい"],
+          ["が", ""],
+          ["揃", "そろ"],
+          ["っていなければ、", ""],
+          ["審査", "しんさ"],
+          ["を", ""],
+          ["受", "う"],
+          ["け", ""],
+          ["付", "つ"],
+          ["けることはできない。", ""]
+        ],
+        "en": "Applications cannot be accepted for review unless all the required documents are complete."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["必要", "ひつよう"],
+      ["なものが", ""],
+      ["全部", "ぜんぶ"],
+      ["あり、", ""],
+      ["足", "た"],
+      ["りないものがない", ""],
+      ["状態", "じょうたい"],
+      ["になることです。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
