@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-30",
+  "word": {
+    "text": "寺院",
+    "reading": "じいん",
+    "pos": [
+      "Noun"
+    ],
+    "jlpt": "N2",
+    "jmdict_id": 1315250
+  },
+  "definition_en": "Buddhist temple",
+  "glosses": [
+    "religious building",
+    "church",
+    "cathedral",
+    "mosque"
+  ],
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["週末", "しゅうまつ"],
+          ["に、", ""],
+          ["古", "ふる"],
+          ["い", ""],
+          ["寺院", "じいん"],
+          ["へ", ""],
+          ["行", "い"],
+          ["きました。", ""]
+        ],
+        "en": "I went to an old temple on the weekend."
+      },
+      {
+        "segments": [
+          ["京都", "きょうと"],
+          ["には", ""],
+          ["有名", "ゆうめい"],
+          ["な", ""],
+          ["寺院", "じいん"],
+          ["がたくさんあります。", ""]
+        ],
+        "en": "There are many famous temples in Kyoto."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["休日", "きゅうじつ"],
+          ["に", ""],
+          ["友達", "ともだち"],
+          ["と、", ""],
+          ["歴史", "れきし"],
+          ["のある", ""],
+          ["寺院", "じいん"],
+          ["を", ""],
+          ["見学", "けんがく"],
+          ["しました。", ""]
+        ],
+        "en": "On my day off, I toured a historic temple with a friend."
+      },
+      {
+        "segments": [
+          ["この", ""],
+          ["寺院", "じいん"],
+          ["は", ""],
+          ["三", "さん"],
+          ["百", "ひゃく"],
+          ["年", "ねん"],
+          ["以上", "いじょう"],
+          ["前", "まえ"],
+          ["に", ""],
+          ["建", "た"],
+          ["てられたそうです。", ""]
+        ],
+        "en": "I heard this temple was built more than 300 years ago."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["この", ""],
+          ["寺院", "じいん"],
+          ["は", ""],
+          ["長", "なが"],
+          ["い", ""],
+          ["年月", "としつき"],
+          ["を", ""],
+          ["経", "へ"],
+          ["てなお", ""],
+          ["往時", "おうじ"],
+          ["の", ""],
+          ["面影", "おもかげ"],
+          ["をよくとどめており、", ""],
+          ["建築", "けんちく"],
+          ["史", "し"],
+          ["の", ""],
+          ["上", "うえ"],
+          ["でも", ""],
+          ["高", "たか"],
+          ["く", ""],
+          ["評価", "ひょうか"],
+          ["されている。", ""]
+        ],
+        "en": "Even after so many long years, this temple still preserves much of its former appearance and is highly valued in the history of architecture as well."
+      },
+      {
+        "segments": [
+          ["境内", "けいだい"],
+          ["の", ""],
+          ["静", "しず"],
+          ["けさに", ""],
+          ["身", "み"],
+          ["を", ""],
+          ["置", "お"],
+          ["くと、この", ""],
+          ["寺院", "じいん"],
+          ["が", ""],
+          ["人々", "ひとびと"],
+          ["に", ""],
+          ["長", "なが"],
+          ["く", ""],
+          ["親", "した"],
+          ["しまれてきた", ""],
+          ["理由", "りゆう"],
+          ["がおのずと", ""],
+          ["感", "かん"],
+          ["じられる。", ""]
+        ],
+        "en": "Standing in the stillness of the temple grounds, one naturally feels why this temple has been cherished by people for so long."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["仏教", "ぶっきょう"],
+      ["のお", ""],
+      ["寺", "てら"],
+      ["のことです。", ""],
+      ["仏", "ふつ"],
+      ["様", "さま"],
+      ["をまつって、", ""],
+      ["人々", "ひとびと"],
+      ["が", ""],
+      ["祈", "いの"],
+      ["る", ""],
+      ["建物", "たてもの"],
+      ["です。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
