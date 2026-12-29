@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-31",
+  "word": {
+    "text": "言い出す",
+    "reading": "いいだす",
+    "pos": [
+      "Godan verb"
+    ],
+    "jlpt": "N2",
+    "jmdict_id": 1264080
+  },
+  "definition_en": "to begin to say; to start talking; to broach (a matter); to bring up",
+  "glosses": [
+    "to be the first to say",
+    "to suggest (doing)",
+    "to propose"
+  ],
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["友達", "ともだち"],
+          ["が", ""],
+          ["急", "きゅう"],
+          ["に", ""],
+          ["何", "なに"],
+          ["か", ""],
+          ["言", "い"],
+          ["い", ""],
+          ["出", "だ"],
+          ["しました。", ""]
+        ],
+        "en": "My friend suddenly started to say something."
+      },
+      {
+        "segments": [
+          ["先生", "せんせい"],
+          ["が", ""],
+          ["次", "つぎ"],
+          ["の", ""],
+          ["試験", "しけん"],
+          ["のことを", ""],
+          ["言", "い"],
+          ["い", ""],
+          ["出", "だ"],
+          ["しました。", ""]
+        ],
+        "en": "The teacher brought up the next exam."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["田中", "たなか"],
+          ["さんが、みんなの", ""],
+          ["前", "まえ"],
+          ["で", ""],
+          ["旅行", "りょこう"],
+          ["の", ""],
+          ["計画", "けいかく"],
+          ["を", ""],
+          ["言", "い"],
+          ["い", ""],
+          ["出", "だ"],
+          ["した。", ""]
+        ],
+        "en": "In front of everyone, Tanaka suddenly brought up a plan for a trip."
+      },
+      {
+        "segments": [
+          ["母", "はは"],
+          ["が", ""],
+          ["急", "きゅう"],
+          ["に", ""],
+          ["引", "ひ"],
+          ["っ", ""],
+          ["越", "こ"],
+          ["しの", ""],
+          ["話", "はなし"],
+          ["を", ""],
+          ["言", "い"],
+          ["い", ""],
+          ["出", "だ"],
+          ["して、", ""],
+          ["驚", "おどろ"],
+          ["いた。", ""]
+        ],
+        "en": "My mother suddenly brought up moving, and I was surprised."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["会議", "かいぎ"],
+          ["の", ""],
+          ["終盤", "しゅうばん"],
+          ["になって、", ""],
+          ["部長", "ぶちょう"],
+          ["が", ""],
+          ["突然", "とつぜん"],
+          ["予算", "よさん"],
+          ["の", ""],
+          ["見直", "みなお"],
+          ["しを", ""],
+          ["言", "い"],
+          ["い", ""],
+          ["出", "だ"],
+          ["したことで、", ""],
+          ["場", "ば"],
+          ["の", ""],
+          ["空気", "くうき"],
+          ["が", ""],
+          ["一変", "いっぺん"],
+          ["した。", ""]
+        ],
+        "en": "Late in the meeting, the department head suddenly raised the question of revising the budget, and the mood in the room changed completely."
+      },
+      {
+        "segments": [
+          ["彼女", "かのじょ"],
+          ["はずっと", ""],
+          ["黙", "だま"],
+          ["っていたが、ようやく", ""],
+          ["自分", "じぶん"],
+          ["の", ""],
+          ["本当", "ほんとう"],
+          ["の", ""],
+          ["気持", "きも"],
+          ["ちを", ""],
+          ["言", "い"],
+          ["い", ""],
+          ["出", "だ"],
+          ["す", ""],
+          ["決心", "けっしん"],
+          ["をしたようだった。", ""]
+        ],
+        "en": "She had stayed silent the whole time, but she seemed to have finally resolved to voice her true feelings."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["何", "なに"],
+      ["かを", ""],
+      ["話", "はな"],
+      ["し", ""],
+      ["始", "はじ"],
+      ["めることです。", ""],
+      ["自分", "じぶん"],
+      ["から", ""],
+      ["話題", "わだい"],
+      ["を", ""],
+      ["出", "だ"],
+      ["すことです。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
