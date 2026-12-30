@@ -66,3 +66,4 @@
 {"at":"2026-12-27T04:08:01.476Z","date":"2026-12-29","word":"揃う","id":1406110,"outcome":"ai","attempts":1,"model":"claude-haiku-5-5","verify_model":"claude-haiku-5-5","input_tokens":2965,"output_tokens":1472}
 {"at":"2026-12-28T04:09:44.206Z","date":"2026-12-30","word":"寺院","id":1315250,"outcome":"ai","attempts":1,"model":"claude-haiku-5-5","verify_model":"claude-haiku-5-5","input_tokens":2905,"output_tokens":2225}
 {"at":"2026-12-29T04:17:25.814Z","date":"2026-12-31","word":"言い出す","id":1264080,"outcome":"ai","attempts":1,"model":"claude-haiku-5-5","verify_model":"claude-haiku-5-5","input_tokens":2948,"output_tokens":2067}
+{"at":"2026-12-30T04:08:40.542Z","date":"2027-01-01","word":"放射","id":1516600,"outcome":"ai","attempts":1,"model":"claude-haiku-5-5","verify_model":"claude-haiku-5-5","input_tokens":2791,"output_tokens":1655}

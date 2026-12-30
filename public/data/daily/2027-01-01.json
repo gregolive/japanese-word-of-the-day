@@ -1,0 +1,129 @@
+{
+  "date": "2027-01-01",
+  "word": {
+    "text": "放射",
+    "reading": "ほうしゃ",
+    "pos": ["Noun", "Suru verb"],
+    "jlpt": "N1",
+    "jmdict_id": 1516600
+  },
+  "definition_en": "radiation; emission",
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["太陽", "たいよう"],
+          ["から", ""],
+          ["光", "ひかり"],
+          ["が", ""],
+          ["放射", "ほうしゃ"],
+          ["されています。", ""]
+        ],
+        "en": "Light is radiating from the sun."
+      },
+      {
+        "segments": [
+          ["ストーブから", ""],
+          ["熱", "ねつ"],
+          ["が", ""],
+          ["放射", "ほうしゃ"],
+          ["されています。", ""]
+        ],
+        "en": "Heat is radiating from the stove."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["電球", "でんきゅう"],
+          ["は", ""],
+          ["光", "ひかり"],
+          ["を", ""],
+          ["放射", "ほうしゃ"],
+          ["するので、", ""],
+          ["部屋", "へや"],
+          ["が", ""],
+          ["明", "あか"],
+          ["るくなります。", ""]
+        ],
+        "en": "The light bulb emits light, so the room becomes bright."
+      },
+      {
+        "segments": [
+          ["ストーブは", ""],
+          ["熱", "ねつ"],
+          ["を", ""],
+          ["放射", "ほうしゃ"],
+          ["して、", ""],
+          ["部屋", "へや"],
+          ["を", ""],
+          ["暖", "あたた"],
+          ["めてくれます。", ""]
+        ],
+        "en": "The stove radiates heat and warms the room for us."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["太陽", "たいよう"],
+          ["は", ""],
+          ["膨大", "ぼうだい"],
+          ["な", ""],
+          ["量", "りょう"],
+          ["のエネルギーを", ""],
+          ["宇宙", "うちゅう"],
+          ["へ", ""],
+          ["放射", "ほうしゃ"],
+          ["し", ""],
+          ["続", "つづ"],
+          ["けている。", ""]
+        ],
+        "en": "The sun continuously emits an enormous amount of energy into space."
+      },
+      {
+        "segments": [
+          ["街灯", "がいとう"],
+          ["の", ""],
+          ["光", "ひかり"],
+          ["が", ""],
+          ["霧", "きり"],
+          ["の", ""],
+          ["中", "なか"],
+          ["へ", ""],
+          ["柔", "やわ"],
+          ["らかく", ""],
+          ["放射", "ほうしゃ"],
+          ["され、", ""],
+          ["夜道", "よみち"],
+          ["をほのかに", ""],
+          ["照", "て"],
+          ["らしている。", ""]
+        ],
+        "en": "The glow of the streetlamp spreads softly into the mist, faintly lighting the night road."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["光", "ひかり"],
+      ["や", ""],
+      ["熱", "ねつ"],
+      ["が、", ""],
+      ["中心", "ちゅうしん"],
+      ["から", ""],
+      ["外", "そと"],
+      ["へ", ""],
+      ["広", "ひろ"],
+      ["がって", ""],
+      ["出", "で"],
+      ["ていくことです。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
