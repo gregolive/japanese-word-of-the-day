@@ -1,0 +1,141 @@
+{
+  "date": "2027-01-02",
+  "word": {
+    "text": "処置",
+    "reading": "しょち",
+    "pos": ["Noun", "Suru verb"],
+    "jlpt": "N1",
+    "jmdict_id": 1342470
+  },
+  "definition_en": "measure; step; dealing with",
+  "glosses": [
+    "medical treatment"
+  ],
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["ペンキがこぼれたので、すぐ", ""],
+          ["処置", "しょち"],
+          ["をしました。", ""]
+        ],
+        "en": "The paint spilled, so I quickly took care of it."
+      },
+      {
+        "segments": [
+          ["水", "みず"],
+          ["がもれていたので、すぐ", ""],
+          ["処置", "しょち"],
+          ["をしてください。", ""]
+        ],
+        "en": "Water was leaking, so please deal with it right away."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["教室", "きょうしつ"],
+          ["の", ""],
+          ["騒音", "そうおん"],
+          ["を", ""],
+          ["減", "へ"],
+          ["らすために、", ""],
+          ["学校", "がっこう"],
+          ["は", ""],
+          ["新", "あたら"],
+          ["しい", ""],
+          ["処置", "しょち"],
+          ["を", ""],
+          ["検討", "けんとう"],
+          ["しています。", ""]
+        ],
+        "en": "To reduce the noise in the classrooms, the school is considering new measures."
+      },
+      {
+        "segments": [
+          ["この", ""],
+          ["問題", "もんだい"],
+          ["には", ""],
+          ["早急", "そうきゅう"],
+          ["な", ""],
+          ["処置", "しょち"],
+          ["が", ""],
+          ["必要", "ひつよう"],
+          ["だと", ""],
+          ["思", "おも"],
+          ["います。", ""]
+        ],
+        "en": "I think this problem needs prompt action."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["問題", "もんだい"],
+          ["の", ""],
+          ["根本", "こんぽん"],
+          ["原因", "げんいん"],
+          ["を", ""],
+          ["究明", "きゅうめい"],
+          ["しないまま", ""],
+          ["応急", "おうきゅう"],
+          ["的", "てき"],
+          ["な", ""],
+          ["処置", "しょち"],
+          ["を", ""],
+          ["講", "こう"],
+          ["じても、", ""],
+          ["同", "おな"],
+          ["じ", ""],
+          ["失敗", "しっぱい"],
+          ["は", ""],
+          ["繰", "く"],
+          ["り", ""],
+          ["返", "かえ"],
+          ["されるだろう。", ""]
+        ],
+        "en": "Even if temporary measures are taken without first identifying the root cause, the same failure will likely be repeated."
+      },
+      {
+        "segments": [
+          ["担当", "たんとう"],
+          ["者", "しゃ"],
+          ["は", ""],
+          ["迅速", "じんそく"],
+          ["かつ", ""],
+          ["的確", "てきかく"],
+          ["な", ""],
+          ["処置", "しょち"],
+          ["を", ""],
+          ["施", "ほどこ"],
+          ["し、", ""],
+          ["混乱", "こんらん"],
+          ["の", ""],
+          ["拡大", "かくだい"],
+          ["を", ""],
+          ["食", "く"],
+          ["い", ""],
+          ["止", "と"],
+          ["めた。", ""]
+        ],
+        "en": "The person in charge took swift and appropriate steps, halting the spread of the confusion."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["問題", "もんだい"],
+      ["が", ""],
+      ["起", "お"],
+      ["きたときに、それを", ""],
+      ["直", "なお"],
+      ["すためにすることです。ふつうは、すばやくおこないます。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
