@@ -1,0 +1,140 @@
+{
+  "date": "2027-01-03",
+  "word": {
+    "text": "田植え",
+    "reading": "たうえ",
+    "pos": [
+      "Noun"
+    ],
+    "jlpt": "N2",
+    "jmdict_id": 1442810
+  },
+  "definition_en": "rice planting",
+  "sentences": {
+    "beginner": [
+      {
+        "segments": [
+          ["毎年", "まいとし"],
+          ["、", ""],
+          ["五月", "ごがつ"],
+          ["に", ""],
+          ["田植", "たう"],
+          ["えをします。", ""]
+        ],
+        "en": "We do rice planting every year in May."
+      },
+      {
+        "segments": [
+          ["祖父", "そふ"],
+          ["の", ""],
+          ["田植", "たう"],
+          ["えを", ""],
+          ["手伝", "てつだ"],
+          ["いました。", ""]
+        ],
+        "en": "I helped my grandfather with the rice planting."
+      }
+    ],
+    "intermediate": [
+      {
+        "segments": [
+          ["子", "こ"],
+          ["どものころ、", ""],
+          ["祖父", "そふ"],
+          ["の", ""],
+          ["田", "た"],
+          ["んぼで", ""],
+          ["田植", "たう"],
+          ["えを", ""],
+          ["手伝", "てつだ"],
+          ["ったことがあります。", ""]
+        ],
+        "en": "When I was a child, I once helped with the rice planting in my grandfather's paddy field."
+      },
+      {
+        "segments": [
+          ["雨", "あめ"],
+          ["が", ""],
+          ["続", "つづ"],
+          ["いたので、", ""],
+          ["田植", "たう"],
+          ["えの", ""],
+          ["時期", "じき"],
+          ["が", ""],
+          ["遅", "おく"],
+          ["れてしまった。", ""]
+        ],
+        "en": "Because the rain kept falling, the time for rice planting was delayed."
+      }
+    ],
+    "advanced": [
+      {
+        "segments": [
+          ["梅雨入", "つゆい"],
+          ["り", ""],
+          ["前", "まえ"],
+          ["に", ""],
+          ["田植", "たう"],
+          ["えを", ""],
+          ["済", "す"],
+          ["ませるため、", ""],
+          ["農家", "のうか"],
+          ["は", ""],
+          ["夜明", "よあ"],
+          ["けとともに", ""],
+          ["作業", "さぎょう"],
+          ["へ", ""],
+          ["向", "む"],
+          ["かう。", ""]
+        ],
+        "en": "To finish the rice planting before the rainy season sets in, farmers head out to work at daybreak."
+      },
+      {
+        "segments": [
+          ["機械", "きかい"],
+          ["化", "か"],
+          ["が", ""],
+          ["進", "すす"],
+          ["んだ", ""],
+          ["今", "いま"],
+          ["でも、", ""],
+          ["田植", "たう"],
+          ["えは", ""],
+          ["農村", "のうそん"],
+          ["の", ""],
+          ["春", "はる"],
+          ["を", ""],
+          ["告", "つ"],
+          ["げる", ""],
+          ["大切", "たいせつ"],
+          ["な", ""],
+          ["行事", "ぎょうじ"],
+          ["として", ""],
+          ["受", "う"],
+          ["け", ""],
+          ["継", "つ"],
+          ["がれている。", ""]
+        ],
+        "en": "Even now that mechanization has advanced, rice planting is passed down as an important seasonal event that heralds spring in farming villages."
+      }
+    ]
+  },
+  "definition_ja": {
+    "segments": [
+      ["田", "た"],
+      ["んぼに、", ""],
+      ["稲", "いね"],
+      ["の", ""],
+      ["苗", "なえ"],
+      ["を", ""],
+      ["植", "う"],
+      ["えることです。", ""]
+    ],
+    "source": "ai"
+  },
+  "generated_by": {
+    "model": "claude-haiku-5-5",
+    "verified": true,
+    "reviewed": true
+  }
+}
