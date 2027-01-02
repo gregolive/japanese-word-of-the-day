@@ -69,3 +69,4 @@
 {"at":"2026-12-30T04:08:40.542Z","date":"2027-01-01","word":"放射","id":1516600,"outcome":"ai","attempts":1,"model":"claude-haiku-5-5","verify_model":"claude-haiku-5-5","input_tokens":2791,"output_tokens":1655}
 {"at":"2026-12-31T04:08:31.179Z","date":"2027-01-02","word":"処置","id":1342470,"outcome":"ai","attempts":1,"model":"claude-haiku-5-5","verify_model":"claude-haiku-5-5","input_tokens":2906,"output_tokens":2012}
 {"at":"2027-01-01T04:08:06.311Z","date":"2027-01-03","word":"田植え","id":1442810,"outcome":"ai","attempts":1,"model":"claude-haiku-5-5","verify_model":"claude-haiku-5-5","input_tokens":2822,"output_tokens":1474}
+{"at":"2027-01-02T04:07:45.814Z","date":"2027-01-04","word":"村","id":1406820,"outcome":"ai","attempts":1,"model":"claude-haiku-5-5","verify_model":"claude-haiku-5-5","input_tokens":2774,"output_tokens":1374}
